@@ -6,6 +6,8 @@ Click on the two opposing corners of where you want to create a new quarter, lef
 
 Once you have the area you want to turn into a quarter selected, type `/quarters selection add`, this will add that cuboid to your currently selected cuboids and the particle outline will change to reflect this. If you would like to add more cuboids to your selection to create a custom shape select another area and add it to your selection with that command again. Keep in mind that cuboids within your selection are not allowed to overlap, but they are allowed to be separate from each other.
 
+If you have made a mistake with your selection, you can stand within a cuboid you have added already and type `/quarters selection remove` to remove it from your selection. Additionally, you can send `/quarters selection clear` to completely remove all cuboids you have currently selected.
+
 Keep in mind that while creating a quarter some servers may impose certain restrictions such as a maximum number of cuboids per quarter, max number of quarters per town, or max block volume per cuboid.
 
 # Making a quarter from your selection
