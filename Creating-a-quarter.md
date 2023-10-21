@@ -1,5 +1,7 @@
 The most intuitive way to create a quarter is to use the wand item, this is by default flint. If you cannot get access to a wand, the commands `/quarters pos1` and `/quarters pos2` will suffice.
 
+---
+
 # Selecting a region
 
 Click on the two opposing corners of where you want to create a new quarter, left for pos1, right for pos2. Ensure the positions you select form an area that is entirely within a singular town with no wilderness inside it's bounds. On a server with a default Quarter's config your selection should be highlighted with a series of particles, adjust your selection if it is not correct.
