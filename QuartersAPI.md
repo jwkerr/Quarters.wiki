@@ -50,7 +50,7 @@ QuartersTown quartersTown = QuartersAPI.getInstance().getQuartersTown(town);
 List<Quarter> quarterList = quartersTown.getQuarters();
 ```
 
-# Working with quarters
+# Working with quarters instances
 
 If you want to make any change to a quarter's properties you must first get an instance of it using one of the above methods, then make any change you need like this:
 
