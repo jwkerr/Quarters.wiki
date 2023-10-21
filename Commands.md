@@ -39,7 +39,7 @@
   - setowner {username}: used to forcefully change the owner of a quarter, respects embassy status
   - toggle:
     - embassy: used to forcefully toggle a quarter's embassy status
-  - trust
+  - trust:
     - add: forcefully add a resident as trusted in a quarter, this will allow them the same build, switch, destroy and itemuse permissions as the owner
     - remove: forcefully remove a resident as trusted in a quarter
     - clear: forcefully remove all trusted residents from a quarter
