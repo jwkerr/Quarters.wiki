@@ -56,6 +56,8 @@ If you want to make any change to a quarter's properties you must first get an i
 
 ```java
 // Change a quarter's owner
+UUID uuid = player.getUniqueId(); // We use UUIDs internally and resolve a resident from there to allow for graceful cleanup after resident deletion
+
 quarter.setOwner(uuid);
 quarter.setClaimedAt(Instant.now().toEpochMilli());
 quarter.save(); // Ensure you .save() after any change you make, the only exception to this is the .delete() method which "saves" itself
