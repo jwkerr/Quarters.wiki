@@ -12,4 +12,4 @@ If you would like another rank to share these perms with the mayor such as the c
 
 ## Staff permissions
 
-It is recommended that you give your staff the permission node `quarters.command.quartersadmin.*` and `quaters.action.quartersadmin.*` (assuming your staff are trustworthy).
+It is recommended that you give your staff the permission node `quarters.command.quartersadmin.*` and `quarters.action.quartersadmin.*` (assuming your staff are trustworthy).
