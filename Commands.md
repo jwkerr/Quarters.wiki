@@ -1,6 +1,6 @@
 # Standard commands
 
-- /quarters
+- /quarters (/q)
   - claim: used to claim a quarter that is for sale
   - colour {r} {g} {b}: used to change the particle outline colour of a quarter, takes in three int values between 0-255
   - create: used to turn a selection into a quarter
@@ -29,7 +29,7 @@
 
 # Admin commands
 
-- /quartersadmin
+- /quartersadmin (/qa)
   - colour {r} {g} {b}: used to forcefully change the particle outline colour of a quarter, takes in three int values between 0-255
   - delete: used to forcefully delete the quarter you are currently standing in
   - evict used to forcefully evict the owner of the quarter you are standing in
