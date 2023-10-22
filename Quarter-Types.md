@@ -8,7 +8,7 @@ This is the default quarter type, it can have an owner and the owner can set tru
 
 # Commons
 
-The commons quarter type allows players to switch and item use within the quarter. By default these extra permissions are only granted to residents of the town the quarter is in but this can be extended to non-residents by setting the quarter to an embassy using `/quarters toggle embassy`.
+The commons quarter type allows players to switch and item use within the quarter. It also allows players to use beds in the quarter's bounds. By default these extra permissions are only granted to residents of the town the quarter is in but this can be extended to non-residents by setting the quarter to an embassy using `/quarters toggle embassy`.
 
 # Shop
 
