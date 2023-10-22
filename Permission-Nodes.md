@@ -12,6 +12,7 @@
 - quarters.action.embassy: Grants permission to toggle a quarter's embassy status
 - quarters.action.evict: Grants permission to evict the owner of a quarter
 - quarters.action.sell: Grants permission to sell quarters
+- quarters.action.trust: Grants permission to manage trusted players in quarters
 - quarters.action.type: Grants permission to change a quarter's type
 
 ---
@@ -29,7 +30,7 @@
 - quarters.command.quarters.pos: Grants permission to select areas with commands
 - quarters.command.quarters.sell: Grants permission to use the sell command
 - quarters.command.quarters.toggle: Grants permission to use the toggle command
-- quarters.command.quarters.trust: Grants permission to manage trusted users in your quarter
+- quarters.command.quarters.trust: Grants permission to use the trust command
 - quarters.command.quarters.type: Grants permission to use the type command
 - quarters.command.quarters.unclaim: Grants permission to unclaim owned quarters
 
