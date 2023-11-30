@@ -1,6 +1,6 @@
 The QuartersAPI class is not fully fleshed out yet and there are no guarantees anything will stay where it is. There are currently no events to listen for within Quarters however they will likely be included in future releases.
 
-To get an instance of the QuartersAPI class add the plugin as a dependency in your build system (https://jitpack.io/#Fruitloopins/Quarters) and use this code:
+To get an instance of the QuartersAPI class add the plugin as a provided dependency in your build system (https://jitpack.io/#Fruitloopins/Quarters) and use this code:
 
 ```java
 QuartersAPI quartersAPI = QuartersAPI.getInstance();
