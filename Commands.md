@@ -9,7 +9,7 @@
   - evict: used to evict the owner of the quarter you are standing in
   - here: used to view information about the quarter you are standing in
   - info: used to view information about the quarters plugin such as the current version
-  - pos1 & pos2: command bypass to set positions without a wand
+  - pos1 {x} {y} {z} & pos2 {x} {y} {z}: command bypass to set positions without a wand, coordinates are optional and relative to the player's position
   - selection: command to manage wand selections
     - add: adds a selected cuboid to your current selection
     - remove: removes the cuboid you are standing in from your current selection
