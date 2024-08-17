@@ -7,3 +7,6 @@ Backup your server before doing ANY of the steps below, you will NOT be given an
 2. Keep the server closed to players while porting old quarters, any new ones a player may make will be overridden by ported ones to prevent conflicts
 3. Run the command `/qa port true`, the true argument will enable console output and is the only way to see what went wrong if anything does go wrong
 4. At this point you should hopefully have all your quarters successfully ported, any towns that did successfully port will have the old quarter data deleted as it is no longer needed, any towns that may have not been successful for whatever reason will keep their old metadata so it can still be ported, if the console tells you any did fail, join our Discord for support
+
+## Example video
+https://youtu.be/VyMNCT6dXOI
