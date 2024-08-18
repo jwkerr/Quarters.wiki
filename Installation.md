@@ -1,15 +1,22 @@
-You can choose to simply drag and drop install Quarters, however for the best user experience it is recommended that you follow the steps below.
-
----
-
-# Permissions
-
 ## Player permissions
+Most perms that will actually make quarters usable are not available by default, this is due to creating them being an elevated permission.
+It is recommended to give mayors and town staff these permissions:
+- `quarters.landlord`
+- `quarters.landlord.receive_command_feedback_from_town_members`
 
-By default mayors will be able to (within their town) create quarters, delete quarters, evict players etc. All players can additionally "use" every command as in run it but they won't necessarily do anything as a lot require an additional permission node.
+(If you are lazy, you can just give `quarters.command.quarters.*` for these perms if you want them to have all of them)
+- `quarters.command.quarters.create`
+- `quarters.command.quarters.edit.addselection`
+- `quarters.command.quarters.edit.remove`
+- `quarters.command.quarters.evict`
+- `quarters.command.quarters.sell`
+- `quarters.command.quarters.set.defaultsellprice`
+- `quarters.command.quarters.set.owner`
+- `quarters.command.quarters.set.type`
+- `quarters.command.quarters.toggle.embassy`
+- `quarters.command.quarters.toggle.sellondelete`
 
-If you would like another rank to share these perms with the mayor such as the co-mayor role, you should access your townyperms.yml file in `plugins/towny/settings/townyperms.yml` and give them the permission node `quarters.action.*`. You can also choose to look through the permission nodes section of the wiki to find specific nodes you want to give rather than using the wildcard permission node.
+These are the perms marked as "False" on the [Commands & Permissions](https://github.com/jwkerr/Quarters/wiki/Commands-&-Permissions) page
 
 ## Staff permissions
-
-It is recommended that you give your staff the permission node `quarters.command.quartersadmin.*` and `quarters.action.quartersadmin.*` (assuming your staff are trustworthy).
+It is recommended that you give your staff the permission node `quarters.command.quartersadmin` and `quarters.command.quartersadmin.*` (assuming your staff are trustworthy). You many want to not do this though and just give them the things you think they need and/or negate the ones they don't need.
