@@ -1,5 +1,5 @@
 - [Creating a Quarter](https://github.com/Fruitloopins/Quarters/wiki/Creating-a-Quarter)
-- [Commands & Permission](https://github.com/jwkerr/Quarters/wiki/Commands-&-Permissions)
+- [Commands & Permissions](https://github.com/jwkerr/Quarters/wiki/Commands-&-Permissions)
 - [Quarter Types](https://github.com/Fruitloopins/Quarters/wiki/Quarter-Types)
 
 # Admin Guide
