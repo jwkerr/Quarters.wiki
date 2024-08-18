@@ -3,7 +3,7 @@ Most perms that will actually make quarters usable are not available by default 
 
 If you would like to extend permissions to town staff, you should give these permissions through `townyperms.yml`:
 - `quarters.landlord`
-- `quarters.landlord.receive_command_feedback_from_town_members` (recommended you give this to mayors too)
+- `quarters.landlord.receive_command_feedback_from_town_members`
 
 (If you are lazy, you can just give `quarters.command.quarters.*` for these perms if you want them to have all of them)
 - `quarters.command.quarters.create`
