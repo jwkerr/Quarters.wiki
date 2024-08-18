@@ -1,9 +1,9 @@
 ## Player permissions
-Most perms that will actually make quarters usable are not available by default, this is due to creating them being an elevated permission.
+Most perms that will actually make quarters usable are not available by default to non-mayors. Mayors are given a bypass for most elevated command methods, however this can be disabled in the config if you would like to restrict mayors' permission to certain actions.
 
-It is recommended to give mayors and town staff these permissions through `townyperms.yml`:
+If you would like to extend permissions to town staff, you should give these permissions through `townyperms.yml`:
 - `quarters.landlord`
-- `quarters.landlord.receive_command_feedback_from_town_members`
+- `quarters.landlord.receive_command_feedback_from_town_members` (recommended you give this to mayors too)
 
 (If you are lazy, you can just give `quarters.command.quarters.*` for these perms if you want them to have all of them)
 - `quarters.command.quarters.create`
