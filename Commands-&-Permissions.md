@@ -32,7 +32,7 @@ Within the standard commands, here is what the default boolean values mean:
     - defaultsellprice | `quarters.command.quarters.set.defaultsellprice` | False
     - name | `quarters.command.quarters.set.name` | True*
     - owner | `quarters.command.quarters.set.owner` | False
-    - particlesize | `quarters.command.quarters.set.particlesize | True
+    - particlesize | `quarters.command.quarters.set.particlesize` | True
     - perm | `quarters.command.quarters.set.perm` | True*
     - type | `quarters.command.quarters.set.type` | False
   - toggle | `quarters.command.quarters.toggle` | True
