@@ -11,6 +11,7 @@ Within the standard commands, here is what the default boolean values mean:
 - /quarters (/q) | `quarters.command.quarters` | True
   - claim | `quarters.command.quarters.claim` | True
   - create | `quarters.command.quarters.create` | False
+  - delete | - `quarters.command.quarters.delete` | False
   - edit | `quarters.command.quarters.edit` | True
     - addselection | `quarters.command.quarters.edit.addselection` | False
     - remove | `quarters.command.quarters.edit.remove` | False
