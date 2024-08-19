@@ -7,6 +7,7 @@ If you would like to extend permissions to town staff, you should give these per
 
 (If you are lazy, you can just give `quarters.command.quarters.*` for these perms if you want them to have all of them)
 - `quarters.command.quarters.create`
+- `quarters.command.quarters.delete`
 - `quarters.command.quarters.edit.addselection`
 - `quarters.command.quarters.edit.remove`
 - `quarters.command.quarters.evict`
