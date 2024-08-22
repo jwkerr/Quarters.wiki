@@ -39,6 +39,7 @@ Within the standard commands, here is what the default boolean values mean:
   - toggle | `quarters.command.quarters.toggle` | True
     - constantoutlines | `quarters.command.quarters.toggle.constantoutlines` | True
     - embassy | `quarters.command.quarters.toggle.embassy` | False
+    - entryblinking | `quarters.command.quarters.toggle.entryblinking` | True
     - entrynotifications | `quarters.command.quarters.toggle.entrynotifications` | True
     - sellondelete | `quarters.command.quarters.toggle.sellondelete` | False
   - trust | `quarters.command.quarters.trust` | True
