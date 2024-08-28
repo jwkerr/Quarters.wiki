@@ -1,4 +1,5 @@
 - `quarters.wand` | Allows usage of the wand item
+- `quarters.bypass_default_colour` | Grants the ability to bypass the default quarter colour if enabled
 - `quarters.landlord` | Allows town staff to perform actions on quarters that quarter owners can do such as changing the name or colour
 - `quarters.landlord.receive_command_feedback_from_town_members` | Allows town staff to receive command feedback from other players in their town in a grey colour
 
