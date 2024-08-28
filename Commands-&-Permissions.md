@@ -32,6 +32,7 @@ Within the standard commands, here is what the default boolean values mean:
     - anchor | Set the "anchor" of the quarter you are standing in, this is used for some internal distance measurements and can be seen as a "home" | `quarters.command.quarters.set.anchor` | True*
     - colour | Change the colour of a quarter |`quarters.command.quarters.set.colour` | True*
     - defaultsellprice | Change the default sell price of quarters in your town, used when `/q sell` has no argument or when sellondelete is enabled and a resident is deleted | `quarters.command.quarters.set.defaultsellprice` | False
+    - entrynotifications | Change where quarter entry notifications are displayed | `quarters.command.quarters.set.entrynotifications` | True
     - name | Change the name of a quarter shown on `/q here` | `quarters.command.quarters.set.name` | True*
     - owner | Set the owner of a quarter without them needing to claim it | `quarters.command.quarters.set.owner` | False
     - particlesize | When used outside of a quarter: will change your default quarter particle size, when used in a quarter: will change that quarter's particle size for everyone | `quarters.command.quarters.set.particlesize` | True
