@@ -13,6 +13,8 @@ Within the standard commands, here is what the default boolean values mean:
   - claim | Claim a quarter as your own | `quarters.command.quarters.claim` | True
   - create | Create a quarter based off your current selection | `quarters.command.quarters.create` | False
   - delete | Delete the quarter you are standing in | `quarters.command.quarters.delete` | False
+    - all | Delete all the quarters in your town | `quarters.command.quarters.delete.all` | False
+    - plot | Delete all the quarters in the plot you are standing in | `quarters.command.quarters.delete.plot` | False
   - edit | Edit the cuboids within a pre-existing quarter | `quarters.command.quarters.edit` | True
     - addselection | Add your cuboids added with `/q selection add` to the quarter you are standing in | `quarters.command.quarters.edit.addselection` | False
     - remove | Remove the cuboid you are currently standing in from its quarter | `quarters.command.quarters.edit.remove` | False
